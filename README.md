@@ -1,5 +1,7 @@
 # LLM Pipeline Explorer
 
+**Live Demo:** [https://llm-pipeline-explorer-orcin.vercel.app](https://llm-pipeline-explorer-orcin.vercel.app)
+
 An interactive, visual, single-file teaching tool for exploring how Large Language Models process text — from tokenization and vocabulary construction to 3D embedding spaces and semantic similarity.
 
 ## Features
